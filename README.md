@@ -28,3 +28,12 @@ installs
 Each toolkit release rewrites `Formula/regkit.rb` from the release's `SHA256SUMS`
 (`scripts/homebrew-formula.sh` in the toolkit repository) and touches no other file
 here; do not edit it by hand.
+
+## pinfold
+
+[pinfold](https://github.com/adamaltmejd/pinfold) runs coding agents inside isolated
+Linux micro-VMs on Apple silicon Macs (macOS 26+):
+
+```sh
+brew install adamaltmejd/tap/pinfold
+```
