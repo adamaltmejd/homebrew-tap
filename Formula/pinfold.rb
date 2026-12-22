@@ -1,10 +1,10 @@
 class Pinfold < Formula
   desc "Run coding agents inside isolated Linux micro-VMs on Apple silicon"
   homepage "https://github.com/adamaltmejd/pinfold"
-  url "https://github.com/adamaltmejd/pinfold/releases/download/v0.24.3/pinfold-0.24.3-aarch64-apple-darwin",
+  url "https://github.com/adamaltmejd/pinfold/releases/download/v0.24.4/pinfold-0.24.4-aarch64-apple-darwin",
       using: :nounzip
-  version "0.24.3"
-  sha256 "02b1bede604715a4c2efabe526d2a4a3f77e344c3498739d5ef44937c7bc1465"
+  version "0.24.4"
+  sha256 "fff4a142ed479e415f82d6dc97aab65ac96be52919718145b5d51881ffc472b4"
   license "MIT"
 
   depends_on arch: :arm64
